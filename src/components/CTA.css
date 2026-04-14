@@ -1,0 +1,41 @@
+.cta-section {
+  background: var(--bg-elevated);
+}
+
+.cta-box {
+  position: relative;
+  padding: 80px 48px;
+  background: var(--bg-card);
+  border: 1px solid rgba(var(--primary-rgb), 0.15);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.cta-glow {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: var(--primary);
+  border-radius: 50%;
+  filter: blur(150px);
+  opacity: 0.08;
+  top: -200px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.cta-box .section-subtitle {
+  margin: 0 auto 36px;
+}
+
+.cta-btn {
+  font-size: 1rem;
+  padding: 16px 40px;
+}
+
+@media (max-width: 768px) {
+  .cta-box {
+    padding: 48px 24px;
+  }
+}
