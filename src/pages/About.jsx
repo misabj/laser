@@ -73,7 +73,7 @@ export default function About() {
           <div className="about-grid">
             <div className="about-image">
               <img
-                src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=700&h=500&fit=crop"
+                src="/onama.jpeg"
                 alt="Profesionalna estetska oprema"
                 loading="lazy"
               />
